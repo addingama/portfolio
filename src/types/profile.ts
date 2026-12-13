@@ -22,12 +22,14 @@ export interface HeroContent {
   location: string;
   locationNote: string;
   summary: string;
+  photoAlt: string;
   highlights: Array<{ label: string; value: string }>;
   ctas: {
     caseStudies: string;
     timeline: string;
     email: string;
     linkedIn: string;
+    github: string;
   };
 }
 
@@ -79,14 +81,31 @@ export interface LanguageItem {
   level: string;
 }
 
+export interface AvailabilityContent {
+  title: string;
+  labels: {
+    location: string;
+    hours: string;
+    overlap: string;
+    style: string;
+  };
+  location: string;
+  hours: string;
+  overlap: string;
+  asyncNote: string;
+}
+
 export interface ContactContent {
   email: string;
   linkedIn: string;
   linkedInLabel: string;
+  github: string;
+  githubLabel: string;
   copyEmail: string;
   copiedEmail: string;
   resumeCta: string;
   note: string;
+  availability: AvailabilityContent;
 }
 
 export interface UiLabels {
@@ -119,6 +138,7 @@ export interface UiLabels {
     outcomes: string;
     relatedLinks: string;
     readMore: string;
+    liveApps: string;
   };
   resume: {
     title: string;

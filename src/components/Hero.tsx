@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Locale, ProfileContent } from "@/types/profile";
+import { ProfilePhoto } from "@/components/ProfilePhoto";
 
 export function Hero({
   locale,
@@ -15,13 +16,19 @@ export function Hero({
       <div className="container-shell">
         <div className="hero-grid">
           <div>
-            <p className="eyebrow">{hero.location}</p>
-            <h1 className="display-title mt-4 text-[clamp(2.6rem,7vw,4.8rem)]">
-              {hero.name}
-            </h1>
-            <p className="mt-4 text-xl text-[var(--accent-fg)] sm:text-2xl">
-              {hero.role}
-            </p>
+            <div className="hero-intro">
+              <ProfilePhoto alt={hero.photoAlt} size="hero" />
+              <div>
+                <p className="eyebrow">{hero.location}</p>
+                <h1 className="display-title mt-4 text-[clamp(2.6rem,7vw,4.8rem)]">
+                  {hero.name}
+                </h1>
+                <p className="mt-4 text-xl text-[var(--accent-fg)] sm:text-2xl">
+                  {hero.role}
+                </p>
+              </div>
+            </div>
+
             <p className="mt-3 max-w-2xl font-[family-name:var(--font-ibm-plex-mono)] text-sm text-[var(--muted)]">
               {hero.locationNote}
             </p>
@@ -55,6 +62,14 @@ export function Hero({
                 className="btn btn-ghost no-underline"
               >
                 {hero.ctas.linkedIn}
+              </a>
+              <a
+                href={contact.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-ghost no-underline"
+              >
+                {hero.ctas.github}
               </a>
             </div>
           </div>

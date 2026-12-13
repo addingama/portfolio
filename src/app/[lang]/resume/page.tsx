@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PrintButton } from "@/components/PrintButton";
+import { ProfilePhoto } from "@/components/ProfilePhoto";
 import {
   getProfile,
   isLocale,
   locales,
-  withBasePath,
 } from "@/lib/i18n";
 import type { Locale } from "@/types/profile";
 
@@ -28,7 +28,8 @@ export async function generateMetadata({
     title: `${profile.ui.resume.title} — ${profile.hero.name}`,
     description: profile.meta.description,
     alternates: {
-      canonical: withBasePath(`/${lang}/resume/`),
+      // Relative to metadataBase (already includes /portfolio on GitHub Pages).
+      canonical: `/${lang}/resume/`,
     },
   };
 }
@@ -59,14 +60,19 @@ export default async function ResumePage({
         </div>
 
         <header className="border-b border-[var(--border)] pb-6">
-          <h1 className="display-title text-4xl">{profile.hero.name}</h1>
-          <p className="mt-2 text-lg text-[var(--accent-fg)]">
-            {profile.hero.role}
-          </p>
-          <p className="mt-2 font-[family-name:var(--font-ibm-plex-mono)] text-sm text-[var(--muted)]">
-            {profile.hero.location} · {profile.contact.email} ·{" "}
-            {profile.contact.linkedInLabel}
-          </p>
+          <div className="resume-header">
+            <ProfilePhoto alt={profile.hero.photoAlt} size="resume" />
+            <div>
+              <h1 className="display-title text-4xl">{profile.hero.name}</h1>
+              <p className="mt-2 text-lg text-[var(--accent-fg)]">
+                {profile.hero.role}
+              </p>
+              <p className="mt-2 font-[family-name:var(--font-ibm-plex-mono)] text-sm text-[var(--muted)]">
+                {profile.hero.location} · {profile.contact.email} ·{" "}
+                {profile.contact.linkedInLabel} · {profile.contact.githubLabel}
+              </p>
+            </div>
+          </div>
           <p className="mt-4 leading-7 text-[var(--muted)]">
             {profile.hero.summary}
           </p>

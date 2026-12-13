@@ -6,7 +6,6 @@ import {
   getSiteUrl,
   isLocale,
   locales,
-  withBasePath,
 } from "@/lib/i18n";
 import type { Locale } from "@/types/profile";
 import { profileEn } from "@/data/profile.en";
@@ -34,7 +33,8 @@ export async function generateMetadata({
     return {};
   }
 
-  const path = withBasePath(`/${lang}/projects/${slug}/`);
+  // Relative to metadataBase (already includes /portfolio on GitHub Pages).
+  const path = `/${lang}/projects/${slug}/`;
 
   return {
     title: `${study.title} — ${study.company}`,
@@ -42,8 +42,8 @@ export async function generateMetadata({
     alternates: {
       canonical: path,
       languages: {
-        en: withBasePath(`/en/projects/${slug}/`),
-        id: withBasePath(`/id/projects/${slug}/`),
+        en: `/en/projects/${slug}/`,
+        id: `/id/projects/${slug}/`,
       },
     },
     openGraph: {
@@ -161,20 +161,23 @@ export default async function CaseStudyPage({
         {study.links?.length ? (
           <section className="mt-10">
             <h2 className="display-title text-2xl">{labels.relatedLinks}</h2>
-            <ul className="mt-5 space-y-2">
-              {study.links.map((link) => (
-                <li key={link.href}>
+            <div className="case-links case-links--detail mt-5">
+              <span className="case-links__label">{labels.liveApps}</span>
+              <div className="case-links__row">
+                {study.links.map((link) => (
                   <a
+                    key={link.href}
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-[var(--accent)]"
+                    className="external-link"
                   >
                     {link.label}
+                    <span aria-hidden="true">↗</span>
                   </a>
-                </li>
-              ))}
-            </ul>
+                ))}
+              </div>
+            </div>
           </section>
         ) : null}
       </article>
