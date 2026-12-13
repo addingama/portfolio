@@ -11,7 +11,6 @@ import {
   getSiteUrl,
   isLocale,
   locales,
-  withBasePath,
 } from "@/lib/i18n";
 import type { Locale } from "@/types/profile";
 
@@ -28,7 +27,8 @@ export async function generateMetadata({
   }
 
   const profile = getProfile(lang);
-  const path = withBasePath(`/${lang}/`);
+  // Relative to metadataBase (already includes /portfolio on GitHub Pages).
+  const path = `/${lang}/`;
 
   return {
     title: {
@@ -38,8 +38,8 @@ export async function generateMetadata({
     alternates: {
       canonical: path,
       languages: {
-        en: withBasePath("/en/"),
-        id: withBasePath("/id/"),
+        en: "/en/",
+        id: "/id/",
       },
     },
     openGraph: {

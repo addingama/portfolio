@@ -5,7 +5,7 @@ export const profileEn: ProfileContent = {
   meta: {
     title: "Addin Gama Bertaqwa — Senior React Native Developer & Mobile Tech Lead",
     description:
-      "Software engineer with 13+ years of experience and ~7 years focused on React Native. Deep case studies across international e-commerce, research products, GovTech, and IoT.",
+      "Software engineer with 13+ years of experience and ~7 years focused on React Native. Case studies across international e-commerce, research products, GovTech, and IoT.",
     siteName: "Addin Gama Bertaqwa",
   },
   ui: {
@@ -31,16 +31,16 @@ export const profileEn: ProfileContent = {
     sections: {
       caseStudies: "Featured Case Studies",
       caseStudiesIntro:
-        "Four deep-dive engagements that show how engineering decisions, architecture, and delivery shaped production mobile and platform systems.",
+        "Selected engagements that show how architecture, engineering judgment, and delivery shaped production mobile and platform systems.",
       timeline: "Career Timeline",
       timelineIntro:
-        "A filterable view of roles from 2012 to present — expandable cards with the work behind each title.",
+        "Filterable roles from 2012 to present — expand any entry for the work behind the title.",
       capabilities: "Technical Capabilities",
       capabilitiesIntro:
-        "A practical matrix of tools and practices used across mobile, release engineering, web/backend, and leadership.",
+        "Tools and practices used across mobile, release engineering, web/backend, and technical leadership.",
       education: "Education",
       languages: "Languages",
-      contact: "Contact",
+      contact: "Contact & Collaboration",
     },
     timeline: {
       filters: {
@@ -62,6 +62,7 @@ export const profileEn: ProfileContent = {
       outcomes: "Outcomes",
       relatedLinks: "Related Links",
       readMore: "Read case study",
+      liveApps: "Live on",
     },
     resume: {
       title: "Resume",
@@ -76,11 +77,12 @@ export const profileEn: ProfileContent = {
   hero: {
     name: "Addin Gama Bertaqwa",
     role: "Senior React Native Developer · Mobile Tech Lead",
-    location: "Mataram, Indonesia",
+    location: "Mataram, Indonesia (WITA / UTC+8)",
     locationNote:
-      "Remote-ready, with international experience across the US, Mexico, Australia & Indonesia",
+      "Remote collaboration · Available 06:00–22:00 WITA with strong overlap for Australia and comfortable async coverage for US / EU teams",
     summary:
-      "Software engineer with 13+ years of professional experience since 2013 and approximately 7 years focused on React Native development. Hands-on mobile engineer and technical lead delivering production iOS and Android applications, including international e-commerce and research products, plus web and backend systems with Next.js and Laravel.",
+      "Software engineer with 13+ years of professional experience since 2013, including roughly 7 years focused on React Native. I lead and ship production iOS and Android apps for international products, and still contribute hands-on across web and backend with Next.js and Laravel when the work calls for it.",
+    photoAlt: "Portrait of Addin Gama Bertaqwa",
     highlights: [
       { label: "Engineering", value: "13+ Years" },
       { label: "React Native", value: "~7 Years" },
@@ -92,6 +94,7 @@ export const profileEn: ProfileContent = {
       timeline: "Experience Timeline",
       email: "Email",
       linkedIn: "LinkedIn",
+      github: "GitHub",
     },
   },
   caseStudies: [
@@ -101,32 +104,32 @@ export const profileEn: ProfileContent = {
       company: "BILDIT, LLC",
       period: "Sep 2021 – Oct 2026",
       summary:
-        "Built and customized the mobile shopping experience for Mexico’s luxury department store over ~2.5 years on BILDIT’s sample app foundation while leading a team of 4 developers.",
+        "Lead Engineer for Mexico’s flagship luxury department-store app — customizing BILDIT’s React Native foundation into a production shopping experience while mentoring a team of four.",
       overview:
-        "El Palacio de Hierro is Mexico’s luxury department store. At BILDIT, LLC, I worked on the React Native shopping experience built on BILDIT’s sample app foundation, customizing flows for merchandising, browsing, and release operations across a multi-year engagement.",
-      role: "Hands-on mobile engineer and technical lead for a team of 4 developers, owning performance-critical navigation work, OTA modernization, and CMS-driven merchandising integration while delivering production iOS and Android releases.",
+        "El Palacio de Hierro is Mexico’s best-known luxury department store. Through BILDIT, LLC, I helped turn the company’s sample-app foundation into a branded shopping experience for iOS and Android, covering browsing, merchandising surfaces, and release operations across a multi-year engagement.",
+      role: "Hands-on Lead Engineer / React Native Developer for a team of four, owning performance-critical navigation work, OTA modernization, and CMS-driven homepage content while shipping production store releases.",
       challenges: [
         {
-          title: "Navigation Stack Performance Fix",
+          title: "Navigation Stack Performance",
           description:
-            "Resolved progressive browsing slowdowns by restructuring navigation so product listing (PLP), product detail (PDP), and search screens did not accumulate duplicate image-heavy instances in the navigation stack.",
+            "Long browsing sessions slowed down because product listing (PLP), product detail (PDP), and search screens kept stacking duplicate, image-heavy instances. The navigation model needed a structural fix, not cosmetic tuning.",
         },
         {
-          title: "OTA Modernization",
+          title: "OTA Modernization on Bare Workflow",
           description:
-            "Migrated over-the-air updates from CodePush to Expo Updates in an Expo bare-workflow application, modernizing the release path without abandoning the existing native project structure.",
+            "Over-the-air updates still ran on CodePush. The team needed Expo Updates without abandoning the existing Expo bare-workflow native project.",
         },
         {
-          title: "CMS-Driven Remote Merchandising",
+          title: "Remote Merchandising Without Rebuilds",
           description:
-            "Integrated BILDIT CMS-driven homepage banners and content so merchandising could be updated remotely without new native builds.",
+            "Homepage banners and content had to change with campaign cadence. Merchandising teams needed CMS control without waiting on new App Store or Google Play binaries.",
         },
       ],
       architecture: [
-        "Extended BILDIT’s sample-app foundation into a production luxury retail shopping experience for iOS and Android.",
-        "Restructured React Navigation so PLP, PDP, and search routes avoided stacking duplicate image-heavy screens during prolonged browsing sessions.",
-        "Moved OTA delivery from CodePush to Expo Updates while remaining on Expo bare workflow.",
-        "Connected homepage merchandising surfaces to BILDIT CMS so banners and content could ship independently of store binary releases.",
+        "Extended BILDIT’s sample-app foundation into a branded luxury retail shopping experience for iOS and Android.",
+        "Restructured React Navigation so PLP, PDP, and search routes stopped stacking duplicate image-heavy screens during long sessions.",
+        "Moved OTA delivery from CodePush to Expo Updates while staying on Expo bare workflow.",
+        "Wired homepage banners and content to BILDIT CMS so merchandising could ship independently of store binaries.",
       ],
       techStack: [
         "React Native",
@@ -139,10 +142,20 @@ export const profileEn: ProfileContent = {
         "Android",
       ],
       outcomes: [
-        "Delivered and iterated on a production mobile shopping experience for an international luxury retailer over approximately 2.5 years.",
-        "Improved browsing responsiveness by preventing progressive navigation-stack slowdowns on image-heavy product flows.",
-        "Enabled remote merchandising updates without requiring new native builds.",
-        "Led a team of 4 developers while remaining hands-on in architecture and implementation.",
+        "Shipped and iterated a production shopping experience for an international luxury retailer over roughly 2.5 years.",
+        "Restored browsing responsiveness on image-heavy product flows by removing progressive navigation-stack slowdowns.",
+        "Enabled remote merchandising updates without new native builds.",
+        "Led four developers while remaining hands-on in architecture and implementation.",
+      ],
+      links: [
+        {
+          label: "App Store",
+          href: "https://apps.apple.com/us/app/el-palacio-de-hierro/id6449685817",
+        },
+        {
+          label: "Google Play",
+          href: "https://play.google.com/store/apps/details?id=com.eph.superapp",
+        },
       ],
     },
     {
@@ -151,26 +164,26 @@ export const profileEn: ProfileContent = {
       company: "OnTracka Australia Pty Ltd",
       period: "Dec 2019 – Present (maintenance)",
       summary:
-        "Solely developed the React Native mobile app from the ground up for iOS and Android, collaborating with separate backend and web developers, including CI/CD and store releases.",
+        "Sole React Native engineer for an Australian research product — greenfield iOS and Android delivery, store releases, and ongoing maintenance alongside separate backend and web teams.",
       overview:
-        "OnTracka is an Australian research-oriented product. I solely developed the React Native mobile application for iOS and Android from the ground up, collaborating with separate backend and web developers throughout delivery and ongoing maintenance.",
-      role: "Sole React Native mobile engineer responsible for application architecture, feature delivery, CI/CD setup, and App Store / Google Play release processes, with continued maintenance and support.",
+        "OnTracka is an Australian research-oriented product. I owned the mobile surface end to end: architecture, feature delivery, CI/CD, and App Store / Google Play releases, while collaborating with separate backend and web developers through launch and maintenance.",
+      role: "Senior Mobile Engineer / React Native Developer and the sole mobile owner — responsible for application architecture, feature delivery, CI/CD, store publication, and continued support.",
       challenges: [
         {
-          title: "Configuration-Driven Survey Renderer",
+          title: "Configuration-Driven Survey Forms",
           description:
-            "Built a mobile survey experience that displays forms dynamically based on definitions managed through the web administration system, keeping field research flows flexible without hard-coding every form variant in the app.",
+            "Field research needed many form variants. Hard-coding each survey in the app would not scale, so the mobile client had to render forms from definitions managed in the web administration system.",
         },
         {
-          title: "Mobile CI/CD & International Releases",
+          title: "International Mobile Release Pipeline",
           description:
-            "Set up CI/CD workflows and handled build, testing, deployment, and App Store / Google Play store-release processes for international distribution.",
+            "As the only mobile engineer, I also needed reliable build, test, deploy, and store-release workflows for App Store and Google Play distribution.",
         },
       ],
       architecture: [
-        "Designed and implemented the React Native app as a greenfield iOS and Android codebase.",
+        "Designed a greenfield React Native codebase shared across iOS and Android.",
         "Rendered surveys dynamically from configuration definitions managed in the web administration system.",
-        "Collaborated across separate backend and web codebases while owning the mobile delivery surface end to end.",
+        "Kept mobile delivery independent while integrating cleanly with separate backend and web codebases.",
         "Established CI/CD and store-release workflows covering build, testing, deployment, and publication.",
       ],
       techStack: [
@@ -185,9 +198,19 @@ export const profileEn: ProfileContent = {
       ],
       outcomes: [
         "Shipped a production React Native app for iOS and Android as the sole mobile developer.",
-        "Enabled flexible field survey experiences through configuration-driven form rendering.",
-        "Operationalized mobile release pipelines for App Store and Google Play distribution.",
+        "Supported flexible field-survey workflows through configuration-driven form rendering.",
+        "Operationalized App Store and Google Play release pipelines.",
         "Continues to provide maintenance and support.",
+      ],
+      links: [
+        {
+          label: "App Store",
+          href: "https://apps.apple.com/us/app/ontracka-health-research-app/id1488251756",
+        },
+        {
+          label: "Google Play",
+          href: "https://play.google.com/store/apps/details?id=com.ontracka",
+        },
       ],
     },
     {
@@ -196,37 +219,37 @@ export const profileEn: ProfileContent = {
       company: "PT Solusi Hijau Indonesia",
       period: "Nov 2014 – Present",
       summary:
-        "CTO / hands-on engineer leading delivery across Adipura, SIPSD, banksampah.id, and mySmash — spanning government platforms, municipal systems, and SaaS products.",
+        "CTO and hands-on engineer for an Indonesian environmental / GovTech portfolio spanning Adipura, SIPSD, banksampah.id, and mySmash across web, backend, and mobile.",
       overview:
-        "Smash.id is an environmental and GovTech ecosystem under PT Solusi Hijau Indonesia. The portfolio spans government information platforms, regional waste-management systems, and independently developed SaaS products across web, backend, and mobile.",
-      role: "CTO and hands-on engineer leading engineering delivery, architecture, technical decisions, and developer mentoring across multiple products and municipal deployments.",
+        "Smash.id sits under PT Solusi Hijau Indonesia and spans national government information platforms, municipal waste-management systems, and independently built SaaS products. The work cuts across web, backend, and mobile delivery for public-sector and environmental use cases.",
+      role: "CTO / Hands-on Engineer setting technical direction while staying close to architecture, implementation, mentoring, and municipal rollout coordination.",
       challenges: [
         {
-          title: "Adipura Government Platform",
+          title: "National Government Information Platform",
           description:
-            "Built Adipura (https://adipura.kemenlh.go.id), a government environmental information platform, with Next.js and Laravel.",
+            "Adipura needed a dependable public-sector stack for environmental information at national scale, delivered with Next.js and Laravel at https://adipura.kemenlh.go.id.",
         },
         {
-          title: "SIPSD Municipal Rollouts",
+          title: "Multi-City Municipal Rollouts",
           description:
-            "Delivered SIPSD, a regional waste-management information system adopted by 5 Indonesian cities/regencies, coordinating development across municipal deployments.",
+            "SIPSD, a regional waste-management information system, had to be coordinated across five Indonesian cities/regencies with local deployment realities.",
         },
         {
-          title: "banksampah.id Full-Stack SaaS",
+          title: "Independent Full-Stack SaaS Delivery",
           description:
-            "Independently developed banksampah.id as a full-stack SaaS product spanning mobile, web, and backend.",
+            "banksampah.id required a complete mobile, web, and backend product built with lean ownership rather than a large dedicated product team.",
         },
         {
-          title: "Mobile Migration to React Native",
+          title: "Native-to-React-Native Migration",
           description:
-            "banksampah.id Mobile and mySmash began as native Android versions built with one other developer, then later migrated to React Native.",
+            "banksampah.id Mobile and mySmash began as native Android apps built with one other developer, then needed a later migration path to React Native.",
         },
       ],
       architecture: [
         "Set technical direction as CTO while remaining hands-on across architecture and implementation.",
-        "Delivered Adipura with Next.js and Laravel for a government environmental information workload.",
+        "Delivered Adipura with Next.js and Laravel for a government environmental information platform.",
         "Coordinated SIPSD development across multiple municipal deployments.",
-        "Built banksampah.id as an independently developed full-stack SaaS product.",
+        "Built banksampah.id as an independently developed full-stack SaaS product spanning mobile, web, and backend.",
         "Migrated banksampah.id Mobile and mySmash from initial native Android implementations to React Native.",
       ],
       techStack: [
@@ -242,7 +265,7 @@ export const profileEn: ProfileContent = {
       outcomes: [
         "Led long-running engineering delivery across government, municipal, and SaaS products.",
         "Shipped Adipura as a live government environmental information platform.",
-        "Expanded SIPSD adoption across 5 Indonesian cities/regencies.",
+        "Expanded SIPSD adoption across five Indonesian cities/regencies.",
         "Built and evolved banksampah.id and mySmash across native Android and React Native generations.",
       ],
       links: [
@@ -258,32 +281,32 @@ export const profileEn: ProfileContent = {
       company: "PT Lattice Technology",
       period: "Jan 2014 – Dec 2016",
       summary:
-        "Lead Developer building an IoT experimentation platform with MQTT device communication for connected-device and manufacturing use cases.",
+        "Lead Developer for an IoT experimentation platform that used MQTT device communication for connected-device and manufacturing scenarios.",
       overview:
-        "Geeknesia was an IoT experimentation platform developed at PT Lattice Technology for connected-device and manufacturing scenarios, with MQTT used for device communication.",
-      role: "Lead Developer responsible for building the platform, guiding technical implementation, and enabling experimentation around connected devices.",
+        "Geeknesia was an IoT experimentation platform at PT Lattice Technology. The goal was to support connected-device and manufacturing experiments with a flexible platform layer rather than a single fixed product flow.",
+      role: "Lead Developer responsible for platform delivery, technical guidance, and enabling experimentation around connected devices.",
       challenges: [
         {
-          title: "MQTT Device Communication",
+          title: "Reliable Device Communication",
           description:
-            "Implemented MQTT-based communication so connected devices could participate in experimentation and manufacturing-oriented workflows.",
+            "Connected devices needed a practical messaging layer for experimentation and manufacturing-oriented workflows — MQTT became the communication backbone.",
         },
         {
-          title: "Lead Delivery for an IoT Platform",
+          title: "Platform, Not a Single Fixed Flow",
           description:
-            "Led development of an experimentation platform that needed to support evolving connected-device use cases rather than a single fixed product flow.",
+            "The product had to absorb evolving hardware integrations and experiment shapes instead of locking into one predetermined journey.",
         },
       ],
       architecture: [
-        "Built the Geeknesia IoT experimentation platform as Lead Developer.",
+        "Built Geeknesia as an IoT experimentation platform under Lead Developer ownership.",
         "Used MQTT for device communication across connected-device and manufacturing use cases.",
-        "Focused the platform on experimentation workflows that could support evolving hardware integrations.",
+        "Designed around experimentation workflows that could absorb evolving hardware integrations.",
       ],
       techStack: ["MQTT", "IoT", "JavaScript", "Web", "Backend"],
       outcomes: [
-        "Delivered an IoT experimentation platform used for connected-device and manufacturing scenarios.",
+        "Delivered an IoT experimentation platform for connected-device and manufacturing scenarios.",
         "Established MQTT-based device communication as a core platform capability.",
-        "Led technical delivery across the platform’s development lifecycle from 2014 to 2016.",
+        "Led technical delivery across the platform’s lifecycle from 2014 to 2016.",
       ],
     },
   ],
@@ -291,14 +314,14 @@ export const profileEn: ProfileContent = {
     {
       id: "bildit",
       company: "BILDIT, LLC",
-      title: "Senior React Native Developer · Mobile Tech Lead",
+      title: "Lead Engineer / React Native Developer",
       period: "Sep 2021 – Oct 2026",
       location: "Remote · US / Mexico",
       focus: ["mobile", "leadership"],
       summary:
-        "Led and delivered production React Native work for El Palacio de Hierro’s mobile shopping experience, including navigation performance, OTA modernization, and CMS-driven merchandising.",
+        "Led React Native delivery for El Palacio de Hierro’s mobile shopping experience, covering navigation performance, OTA modernization, and CMS-driven merchandising.",
       highlights: [
-        "Led a team of 4 developers while remaining hands-on.",
+        "Led a team of four developers while remaining hands-on.",
         "Fixed progressive browsing slowdowns caused by duplicate image-heavy navigation stack entries.",
         "Migrated OTA updates from CodePush to Expo Updates in Expo bare workflow.",
         "Integrated BILDIT CMS-driven homepage banners and content for remote updates.",
@@ -308,7 +331,7 @@ export const profileEn: ProfileContent = {
     {
       id: "ontracka",
       company: "OnTracka Australia Pty Ltd",
-      title: "React Native Developer",
+      title: "Senior Mobile Engineer / React Native Developer",
       period: "Dec 2019 – Present (maintenance)",
       location: "Remote · Australia",
       focus: ["mobile"],
@@ -333,7 +356,7 @@ export const profileEn: ProfileContent = {
         "Leading engineering delivery, architecture, technical decisions, and mentoring across Adipura, SIPSD, banksampah.id, and mySmash.",
       highlights: [
         "Built Adipura with Next.js and Laravel.",
-        "Coordinated SIPSD across 5 Indonesian cities/regencies.",
+        "Coordinated SIPSD across five Indonesian cities/regencies.",
         "Independently developed banksampah.id as a full-stack SaaS product.",
         "Migrated banksampah.id Mobile and mySmash from native Android to React Native.",
       ],
@@ -373,7 +396,7 @@ export const profileEn: ProfileContent = {
     {
       id: "walden",
       company: "PT Walden Global Services",
-      title: "Software Engineer",
+      title: "Programmer",
       period: "Oct 2012 – Dec 2014",
       location: "Indonesia",
       focus: ["webBackendIot"],
@@ -463,9 +486,26 @@ export const profileEn: ProfileContent = {
     email: "addingama@gmail.com",
     linkedIn: "https://linkedin.com/in/addingama",
     linkedInLabel: "linkedin.com/in/addingama",
+    github: "https://github.com/addingama",
+    githubLabel: "github.com/addingama",
     copyEmail: "Copy email",
     copiedEmail: "Copied",
     resumeCta: "Open print-friendly resume",
-    note: "Open to remote collaboration and deep technical conversations about React Native, mobile architecture, and product delivery.",
+    note: "Open to remote collaboration on React Native products, mobile architecture, and cross-timezone engineering delivery.",
+    availability: {
+      title: "How I Work Remotely",
+      labels: {
+        location: "Location",
+        hours: "Hours",
+        overlap: "Timezone overlap",
+        style: "Working style",
+      },
+      location: "Based in Mataram, Indonesia (WITA / UTC+8)",
+      hours: "Available 06:00–22:00 WITA (UTC+8)",
+      overlap:
+        "Comfortable real-time overlap with Australia (AEST/AEDT) and workable coverage windows for US / EU distributed teams.",
+      asyncNote:
+        "Strong async engineering communication — clear written updates, thoughtful reviews, and reliable follow-through across time zones.",
+    },
   },
 };
